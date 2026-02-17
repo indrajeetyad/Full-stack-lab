@@ -7,7 +7,7 @@ function api2() {
 }
 
 function api3() {
-  return new Promise((resolve) => setTimeout(() => resolve("API 3"), 3000));
+  return new Promise((resolve) => setTimeout(() => resolve("AP 3"), 3000));
 }
 
 async function runParallel() {
