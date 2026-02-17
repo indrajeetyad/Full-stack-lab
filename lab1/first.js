@@ -12,7 +12,7 @@ async function retry(fn, attempts) {
       return await fn();
     } catch (err) {
       if (i === attempts) {
-        throw new Error("Failed after retries");
+        throw new Error("Failed");
       }
       console.log(`Retrying... (${i})`);
     }
