@@ -12,7 +12,7 @@ function fetchOrders() {
 
 function fetchPayments() {
   return new Promise((resolve, reject) => {
-    Math.random() > 0.3 ? resolve("Payments data") : reject("Payments error");
+    Math.random() > 0.3 ? resolve("Payments data") : reject("Payments ");
   });
 }
 
