@@ -7,5 +7,5 @@ const slow = new Promise((resolve) =>
 );
 
 Promise.race([fast, slow])
-  .then((winner) => console.log("Winner:", winner))
+  .then((winner) => console.log("Win:", winner))
   .catch(console.error)
